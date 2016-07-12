@@ -1,4 +1,7 @@
 # Welcome to the aita wiki!
 
-## Laod data from AITA G50 analyser
+## Load data from AITA G50 analyser
 
+
+
+'import loadData_aita as lda'
