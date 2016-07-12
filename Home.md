@@ -2,6 +2,9 @@
 
 ## Load data from AITA G50 analyser
 
+<code type="python">
+import loadData_aita as lda
 
-<% import loadData_aita as lda
-%>
+
+
+< /code>
