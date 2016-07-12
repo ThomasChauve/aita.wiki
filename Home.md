@@ -3,6 +3,5 @@
 ## Load data from AITA G50 analyser
 
 
-<%
-import loadData_aita as lda
+<% import loadData_aita as lda
 %>
