@@ -5,6 +5,4 @@
 <code type="python">
 import loadData_aita as lda
 
-
-
 < /code>
